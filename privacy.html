@@ -5,10 +5,15 @@
     <meta charset="utf-8">
 
     <!--====== Title ======-->
-    <title>Optimise BP</title>
+    <title>Privacy Notice | Optimise BP</title>
 
-    <meta name="description" content="">
+    <meta name="description" content="Read how Optimise BP handles personal information and health data.">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="canonical" href="https://www.optbp.com/privacy.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Privacy Notice | Optimise BP">
+    <meta property="og:description" content="Read how Optimise BP handles personal information and health data.">
+    <meta property="og:url" content="https://www.optbp.com/privacy.html">
 
     <!--====== Favicon Icon ======-->
     <link rel="shortcut icon" href="assets/images/favicon.png" type="image/png">
@@ -28,16 +33,11 @@
     <!--====== Style CSS ======-->
     <link rel="stylesheet" href="assets/css/style.css">
 
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-	<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q7MJJGJZ68"></script>
-	<script>
-	  window.dataLayer = window.dataLayer || [];
-	  function gtag(){dataLayer.push(arguments);}
-	  gtag('js', new Date());
+    
 	
-	  gtag('config', 'G-Q7MJJGJZ68');
-	</script>
 
+<link rel="stylesheet" href="/assets/css/analytics-consent.css">
+<script defer src="/assets/js/analytics-consent.js"></script>
 </head>
 
 <body>
@@ -241,6 +241,14 @@
                         We collect, use and
                         share your personal details obtained through your use of the website or the application as
                         follows:
+                    </P>
+                    <H2>Optional website analytics</H2>
+                    <P>
+                        Google Analytics 4 is used to understand how visitors use this website. It is not loaded unless
+                        you choose “Allow analytics”. If enabled, Google Analytics may store analytics cookies in your
+                        browser. Your choice is stored in this browser's local storage. You can reject or withdraw
+                        permission at any time using the “Privacy settings” control at the bottom of the page. Rejecting
+                        analytics does not affect your use of the website.
                     </P>
                     <ul>
                         <li>
@@ -581,5 +589,5 @@
     <script src="assets/js/main.js"></script>
 
 
-</body>
+<script>document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;if(a.hash==='#contact'||a.textContent.toLowerCase().includes('demonstration'))window.gtag&&window.gtag('event','demo_cta_click',{page_location:location.href,cta_text:a.textContent.trim()});var path=new URL(a.href,location.href).pathname;if(/\.(pdf|exe|msi|zip|docx|xlsx|pptx)$/i.test(path))window.gtag&&window.gtag('event','document_download',{file_name:path.substring(path.lastIndexOf('/')+1)});});</script></body>
 </html>
