@@ -61,6 +61,79 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .button:hover{background:var(--action-hover);color:white}
 .button.small{padding:10px 14px}
 .hero{padding:var(--section-space) var(--page-inset);background:var(--pale);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(1.75rem,4vw,3.5rem);align-items:center}
+.home-masthead {
+  display: grid;
+  grid-template-rows: 6fr 1fr;
+  position: relative;
+  isolation: isolate;
+  background-color: var(--mint);
+}
+
+.home-masthead::before {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  background: url("/assets/images/banner-bg.svg?v=3") center / 100% 100% no-repeat;
+  filter: brightness(.87);
+}
+
+[data-theme="dark"] .home-masthead::before {filter: brightness(.58) saturate(.82)}
+.home-masthead-content {position: relative}
+.home-masthead .site-header {border-bottom: 0}
+.home-masthead .site-header nav a {color: #edf1ff}
+.home-masthead .site-header nav a:hover {text-decoration: underline}
+.home-masthead .hero {background: transparent; padding-bottom: clamp(2rem, 4vw, 3.5rem)}
+.home-particles {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.home-particles span {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: var(--position);
+  width: var(--size);
+  animation: home-bubble-rise var(--duration) var(--delay) linear infinite;
+}
+
+.home-particles span::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  inset-inline-start: 0;
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #ffffff26;
+}
+
+.home-particles span:nth-child(1) {--position: 7%; --size: 32px; --duration: 22s; --delay: -7s}
+.home-particles span:nth-child(2) {--position: 19%; --size: 15px; --duration: 27s; --delay: -19s}
+.home-particles span:nth-child(3) {--position: 35%; --size: 59px; --duration: 34s; --delay: -13s}
+.home-particles span:nth-child(4) {--position: 51%; --size: 24px; --duration: 25s; --delay: -20s}
+.home-particles span:nth-child(5) {--position: 66%; --size: 44px; --duration: 31s; --delay: -5s}
+.home-particles span:nth-child(6) {--position: 79%; --size: 21px; --duration: 24s; --delay: -15s}
+.home-particles span:nth-child(7) {--position: 91%; --size: 38px; --duration: 29s; --delay: -20s}
+
+@keyframes home-bubble-rise {
+  0% {transform: translate(0, 0); opacity: 0}
+  15%, 80% {opacity: 1}
+  100% {transform: translate(1.5rem, -100%); opacity: 0}
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-particles {display: none}
+}
+
+#home .hero-copy {color: #fff}
+#home .hero-copy :is(.eyebrow,.lead,.text-link) {color: #edf1ff}
+#home .hero-copy .text-link:hover {text-decoration: underline}
+#home .hero-copy .button {background: #edf1ff; color: #233578}
+#home .hero-copy .button:hover {background: #fff}
 .eyebrow{font-size:.875rem;letter-spacing:.095em;color:var(--brand-blue);font-weight:700;margin:0 0 .875rem}
 .hero h1,.page-hero h1{font:700 var(--heading-xl)/1.13 "Poppins",sans-serif;letter-spacing:-.035em;margin:0 0 1.125rem;max-width:25ch;text-wrap:balance}
 .lead{color:var(--muted);font-size:clamp(1.0625rem,1rem + .25vw,1.1875rem);max-width:54ch}
@@ -158,6 +231,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 @media(max-width:520px){
   .site-header> a img{width:150px}
   .site-header nav{gap:8px 14px}
+  .home-masthead .site-header nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
   .site-header nav a{font-size:13px!important}
   .site-header nav>.button{margin-left:0;font-size:12px!important}
 }
