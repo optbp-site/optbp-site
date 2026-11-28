@@ -3,12 +3,12 @@
   <desc id="desc">The clinician sets the plan, the patient follows agreed steps in the app, the app supports follow-up, and the clinical team reviews progress and decides what happens next.</desc>
   <defs>
     <style>
-      .font-title{font-family:Arial,Helvetica,sans-serif;font-size:31px;font-weight:600;letter-spacing:.2px;fill:#112c40;}
-      .font-body{font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:400;fill:#52697a;}
+      .font-title{font-family:Arial,Helvetica,sans-serif;font-size:31px;font-weight:600;letter-spacing:.2px;fill:#2e2e2e;}
+      .font-body{font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:400;fill:#6a6972;}
       .font-step{font-family:Arial,Helvetica,sans-serif;font-size:29px;font-weight:700;fill:#fff;dominant-baseline:middle;}
-      .icon-ring{fill:#fff;stroke:#dbe7e8;stroke-width:3.2;}
-      .dotline{stroke:#007e80;stroke-width:3.6;stroke-linecap:round;stroke-dasharray:.5 14;fill:none;}
-      .purple{fill:#007e80;}
+      .icon-ring{fill:#fff;stroke:#e1e6ee;stroke-width:3.2;}
+      .dotline{stroke:#78cbe8;stroke-width:3.6;stroke-linecap:round;stroke-dasharray:.5 14;fill:none;}
+      .purple{fill:#4e69be;}
     </style>
     <clipPath id="pillClip">
       <rect x="0" y="0" width="162" height="68" rx="34"/>
@@ -33,44 +33,44 @@
   <!-- step 1 icon ring -->
   <circle class="icon-ring" cx="275" cy="242" r="105"/>
   <g transform="translate(194 208) rotate(-45 81 34)">
-    <rect x="0" y="0" width="162" height="68" rx="34" fill="#007e80" clip-path="url(#pillClip)"/>
-    <rect x="0" y="34" width="162" height="34" fill="#e7a72b" clip-path="url(#pillClip)"/>
+    <rect x="0" y="0" width="162" height="68" rx="34" fill="#4e69be" clip-path="url(#pillClip)"/>
+    <rect x="0" y="34" width="162" height="34" fill="#f5a623" clip-path="url(#pillClip)"/>
     <rect x="75" y="-8" width="10" height="84" fill="#ffffff" opacity=".9"/>
-    <ellipse cx="118" cy="15" rx="28" ry="10" fill="#dff4ef" opacity=".3"/>
-    <ellipse cx="33" cy="53" rx="28" ry="10" fill="#a6781a" opacity=".18"/>
+    <ellipse cx="118" cy="15" rx="28" ry="10" fill="#eef4fb" opacity=".3"/>
+    <ellipse cx="33" cy="53" rx="28" ry="10" fill="#c68a1c" opacity=".18"/>
   </g>
 
   <!-- step 2 icon ring -->
   <circle class="icon-ring" cx="850" cy="242" r="105"/>
   <g>
-    <rect x="792" y="166" width="84" height="126" rx="10" fill="#112c40"/>
-    <rect x="802" y="177" width="62" height="90" fill="#dff4ef"/>
-    <rect x="820" y="277" width="38" height="6" rx="3" fill="#52697a" opacity=".7"/>
-    <rect x="850" y="180" width="74" height="140" rx="10" fill="#007e80"/>
-    <rect x="862" y="192" width="51" height="101" fill="#f2f8f8"/>
-    <circle cx="887" cy="308" r="4.2" fill="#112c40"/>
+    <rect x="792" y="166" width="84" height="126" rx="10" fill="#2e2e2e"/>
+    <rect x="802" y="177" width="62" height="90" fill="#eef4fb"/>
+    <rect x="820" y="277" width="38" height="6" rx="3" fill="#6a6972" opacity=".7"/>
+    <rect x="850" y="180" width="74" height="140" rx="10" fill="#4e69be"/>
+    <rect x="862" y="192" width="51" height="101" fill="#f7f9fc"/>
+    <circle cx="887" cy="308" r="4.2" fill="#2e2e2e"/>
   </g>
 
   <!-- step 4 icon ring -->
   <circle class="icon-ring" cx="265" cy="740" r="105"/>
   <g>
-    <circle cx="265" cy="740" r="64" stroke="#007e80" stroke-width="14" fill="none"/>
-    <line x1="265" y1="655" x2="265" y2="690" stroke="#007e80" stroke-width="14" stroke-linecap="round"/>
-    <line x1="265" y1="790" x2="265" y2="825" stroke="#007e80" stroke-width="14" stroke-linecap="round"/>
-    <line x1="180" y1="740" x2="215" y2="740" stroke="#007e80" stroke-width="14" stroke-linecap="round"/>
-    <line x1="315" y1="740" x2="350" y2="740" stroke="#007e80" stroke-width="14" stroke-linecap="round"/>
-    <circle cx="265" cy="740" r="23" fill="#e7a72b"/>
+    <circle cx="265" cy="740" r="64" stroke="#4e69be" stroke-width="14" fill="none"/>
+    <line x1="265" y1="655" x2="265" y2="690" stroke="#4e69be" stroke-width="14" stroke-linecap="round"/>
+    <line x1="265" y1="790" x2="265" y2="825" stroke="#4e69be" stroke-width="14" stroke-linecap="round"/>
+    <line x1="180" y1="740" x2="215" y2="740" stroke="#4e69be" stroke-width="14" stroke-linecap="round"/>
+    <line x1="315" y1="740" x2="350" y2="740" stroke="#4e69be" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="265" cy="740" r="23" fill="#f5a623"/>
   </g>
 
   <!-- step 3 icon ring -->
   <circle class="icon-ring" cx="850" cy="740" r="105"/>
   <g>
-    <circle cx="850" cy="740" r="64" stroke="#007e80" stroke-width="14" fill="none"/>
-    <line x1="850" y1="655" x2="850" y2="690" stroke="#007e80" stroke-width="14" stroke-linecap="round"/>
-    <line x1="850" y1="790" x2="850" y2="825" stroke="#007e80" stroke-width="14" stroke-linecap="round"/>
-    <line x1="765" y1="740" x2="800" y2="740" stroke="#007e80" stroke-width="14" stroke-linecap="round"/>
-    <line x1="900" y1="740" x2="935" y2="740" stroke="#007e80" stroke-width="14" stroke-linecap="round"/>
-    <polygon points="792,740 868,704 842,740 868,776" fill="#e7a72b"/>
+    <circle cx="850" cy="740" r="64" stroke="#4e69be" stroke-width="14" fill="none"/>
+    <line x1="850" y1="655" x2="850" y2="690" stroke="#4e69be" stroke-width="14" stroke-linecap="round"/>
+    <line x1="850" y1="790" x2="850" y2="825" stroke="#4e69be" stroke-width="14" stroke-linecap="round"/>
+    <line x1="765" y1="740" x2="800" y2="740" stroke="#4e69be" stroke-width="14" stroke-linecap="round"/>
+    <line x1="900" y1="740" x2="935" y2="740" stroke="#4e69be" stroke-width="14" stroke-linecap="round"/>
+    <polygon points="792,740 868,704 842,740 868,776" fill="#f5a623"/>
   </g>
 
   <!-- step number circles -->
