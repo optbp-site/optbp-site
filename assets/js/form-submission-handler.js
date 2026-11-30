@@ -53,6 +53,10 @@
   function handleFormSubmit(event) {  // handles form submit without any jquery
     event.preventDefault();           // we are submitting via xhr below
     var form = event.target;
+    var previousMessage = form.querySelector(".form-message");
+    if (previousMessage) {
+      previousMessage.textContent = "";
+    }
     var formData = getFormData(form);
     var data = formData.data;
 
@@ -68,17 +72,30 @@
     // xhr.withCredentials = true;
     xhr.setRequestHeader("Content-Type", "application/x-www-form-urlencoded");
     xhr.onreadystatechange = function() {
-        if (xhr.readyState === 4 && xhr.status === 200) {
+        if (xhr.readyState !== 4) {
+          return;
+        }
+
+        if (xhr.status === 200) {
+          if (form.id === 'contact-form' && typeof window.gtag === 'function') {
+            window.gtag('event', 'demo_request_success', { form_id: form.id });
+          }
           form.reset();
-          var formElements = form.querySelector(".form-elements")
+          var formElements = form.querySelector(".form-elements");
           if (formElements) {
-            formElements.style.display = "none"; // hide form
+            formElements.style.display = "none";
           }
           var thankYouMessage = form.querySelector(".thankyou_message");
           if (thankYouMessage) {
             thankYouMessage.style.display = "block";
           }
+          return;
         }
+
+        showFormError(form);
+    };
+    xhr.onerror = function() {
+      showFormError(form);
     };
     // url encode form data for sending as post data
     var encoded = Object.keys(data).map(function(k) {
@@ -86,7 +103,18 @@
     }).join('&');
     xhr.send(encoded);
   }
-  
+
+  function showFormError(form) {
+    var buttons = form.querySelectorAll("button");
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].disabled = false;
+    }
+    var message = form.querySelector(".form-message");
+    if (message) {
+      message.textContent = "We couldn't send your enquiry. Please try again or email support@optbp.com.";
+    }
+  }
+
   function loaded() {
     // bind to the submit event of our form
     var forms = document.querySelectorAll("form.gform");
