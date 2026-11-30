@@ -157,7 +157,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .two-col p{margin:.5rem 0;max-width:55ch}
 .tinted{background:var(--pale)}
 .section-lead{color:var(--muted);max-width:65ch}
-.steps{list-style:none;padding:0;margin:35px 0;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:step}
+.steps{list-style:none;padding:0;margin:35px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:step}
 .steps li{counter-increment:step;padding:20px 17px;background:var(--surface);border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column;gap:10px}
 .steps li:before{content:'0' counter(step);color:var(--brand-blue);font-size:14px;font-weight:800}
 .steps b{font-size:17px}
